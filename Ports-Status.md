@@ -12,8 +12,8 @@
 * Tunics!
 * Revenge of the Titans
 * Death Road to Canada
-Doom rpg
-Doom 2 rpg
+* Doom rpg
+* Doom 2 rpg
 
 ## Previously not working
 
