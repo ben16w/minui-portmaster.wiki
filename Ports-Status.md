@@ -14,6 +14,17 @@
 * Death Road to Canada
 * Doom rpg
 * Doom 2 rpg
+* Garden Story
+* Gato Roboto
+* Super Metroid
+* smworld
+* smb1
+* smbII
+* Sonic 1
+* Sonic 2
+* Sonic CD
+* SteelAssault
+* Rocks N Diamonds
 
 ## Previously not working
 
