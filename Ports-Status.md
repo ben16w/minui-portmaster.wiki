@@ -1,6 +1,5 @@
 ## Reported not working
 
-* To the moon
 * Braid
 * Jazz2
 * Alien vs Predator
@@ -28,6 +27,7 @@
 
 ## Previously not working
 
+* To the moon
 * Shredder's Revenge
 * Celeste
 * Stardew valley
