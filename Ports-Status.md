@@ -27,6 +27,8 @@
 * Sonic 1
 * Sonic 2
 * Sonic CD
+* SRB2
+* SRB2 Kart
 * SteelAssault
 * Rocks N Diamonds
 
