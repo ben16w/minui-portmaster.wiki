@@ -1,11 +1,13 @@
 ## Reported not working
 
+* 2048
 * Braid
 * Jazz2
 * Alien vs Predator
 * Blossom Tales II
 * Steamworld Heist
-* Super Hexagon
+* Dicey Dungeons
+  * Box64 fails looking for `libpulse`
 * DoomRL
 * Doukutsu-rs
 * Tunics!
@@ -15,6 +17,9 @@
 * Doom 2 rpg
 * Garden Story
 * Gato Roboto
+* Luftrausers
+* Super Mario 64 Co-Op DX
+  * Incompatible Glibc (`GLIBC_2.34`/`GLIBCXX_3.4.29`)
 * Super Metroid
 * smworld
 * smb1
@@ -27,11 +32,15 @@
 
 ## Previously not working
 
-* To the moon
-* Shredder's Revenge
+* AM2R
+  * Needs the 32-bit compatible version from [Jeod's Github](https://github.com/JeodC/RHH-Ports/tree/main/ports/released/gamemakerengine/am2r)
 * Celeste
+* Shredder's Revenge
 * Stardew valley
+* Super Hexagon
+* To the moon
 
 ## Ports with other issues
 
 * Dome Romantik - controls
+* SMB1R - launcher needs modifications ([see this gist](https://gist.github.com/Pobega/6fd3fb48a81525591eb283f332b23b44))
