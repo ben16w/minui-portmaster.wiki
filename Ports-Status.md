@@ -18,6 +18,7 @@
 * Garden Story
 * Gato Roboto
 * Luftrausers
+* Rocks N Diamonds
 * Super Mario 64 Co-Op DX
   * Incompatible Glibc (`GLIBC_2.34`/`GLIBCXX_3.4.29`)
 * Super Metroid
@@ -30,7 +31,7 @@
 * SRB2
 * SRB2 Kart
 * SteelAssault
-* Rocks N Diamonds
+* Void Call
 
 ## Previously not working
 
