@@ -45,5 +45,5 @@
 ## Ports with other issues
 
 * Dome Romantik - controls
-* Operius DX - patchscript fails due to incompatibility with ash shell.
+* Operius DX - patchscript fails due to incompatibility with ash shell. Free bundled version works fine (limited to arcade mode)
 * SMB1R - launcher needs modifications ([see this gist](https://gist.github.com/Pobega/6fd3fb48a81525591eb283f332b23b44))
