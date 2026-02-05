@@ -52,4 +52,4 @@
 * Haque - screen flickers
   * disabling the CRT shader in settings makes the flickering disappear.
 * SMB1R - launcher needs modifications ([see this gist](https://gist.github.com/Pobega/6fd3fb48a81525591eb283f332b23b44))
-  * May not be required anymore.
+  * May not be required anymore due to inclusion of bash.
