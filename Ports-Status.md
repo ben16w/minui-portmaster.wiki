@@ -1,39 +1,39 @@
 ## Reported not running
 
 * 2048
+* Alien vs Predator
 * Animal Crossing (GC port)
   * Black textures, unplayable.
   * This port is currently unreleased, this could change anytime.
 * Braid
-* Jazz2
-* Alien vs Predator
 * Blossom Tales II
-* Steamworld Heist
+* Death Road to Canada
 * Dicey Dungeons
   * Box64 fails looking for `libpulse`
+* Doom 2 rpg
+* Doom rpg
 * DoomRL
 * Doukutsu-rs
-* Tunics!
-* Revenge of the Titans
-* Death Road to Canada
-* Doom rpg
-* Doom 2 rpg
 * Garden Story
 * Gato Roboto
+* Jazz2
 * Luftrausers
+* Revenge of the Titans
 * Rocks N Diamonds
-* Super Mario 64 Co-Op DX
-  * Incompatible Glibc (`GLIBC_2.34`/`GLIBCXX_3.4.29`)
-* Super Metroid
-* smworld
 * smb1
 * smbII
+* smworld
 * Sonic 1
 * Sonic 2
 * Sonic CD
 * SRB2
 * SRB2 Kart
 * SteelAssault
+* Steamworld Heist
+* Super Mario 64 Co-Op DX
+  * Incompatible Glibc (`GLIBC_2.34`/`GLIBCXX_3.4.29`)
+* Super Metroid
+* Tunics!
 * Void Call
 
 ## Now running (weren't before)
