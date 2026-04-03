@@ -1,4 +1,4 @@
-## Reported not working
+## Reported not running
 
 * 2048
 * Animal Crossing (GC port)
@@ -36,7 +36,7 @@
 * SteelAssault
 * Void Call
 
-## Previously not working
+## Now running (weren't before)
 
 * AM2R
   * Needs the 32-bit compatible version from [Jeod's Github](https://github.com/JeodC/RHH-Ports/tree/main/ports/released/gamemakerengine/am2r)
