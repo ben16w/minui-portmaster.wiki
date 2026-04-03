@@ -1,6 +1,9 @@
 ## Reported not working
 
 * 2048
+* Animal Crossing (GC port)
+  * Black textures, unplayable.
+  * This port is currently unreleased, this could change anytime.
 * Braid
 * Jazz2
 * Alien vs Predator
