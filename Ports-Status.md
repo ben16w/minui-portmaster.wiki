@@ -18,6 +18,7 @@
 * Gato Roboto
 * Jazz2
 * Luftrausers
+* Mina the Hollower
 * Revenge of the Titans
 * Rocks N Diamonds
 * smb1
