@@ -42,9 +42,6 @@
 * AM2R
   * Needs the 32-bit compatible version from [Jeod's Github](https://github.com/JeodC/RHH-Ports/tree/main/ports/released/gamemakerengine/am2r)
 * Celeste
-* Operius DX - patchscript fails due to incompatibility with ash shell. Free bundled version works fine (limited to arcade mode)
-  * Should be fixed by [this PR](https://github.com/ben16w/minui-portmaster/pull/106)
-  * We previously used [this diff](https://gist.github.com/Pobega/e9a0f509258eee42b1766a70031d00ba) on the patchscript to get it to work.
 * Shredder's Revenge
 * Stardew valley
 * Super Hexagon
